@@ -32,49 +32,49 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by National Bank of Cambodia — 88 rates, first 60 shown. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-25 by National Bank of Cambodia — 88 rates, first 60 shown. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | KHR | buy | 1112 |
 | AED | KHR | middle | 1117.5 |
 | AED | KHR | sell | 1123 |
-| AUD | KHR | buy | 2652 |
-| AUD | KHR | middle | 2665 |
-| AUD | KHR | sell | 2678 |
-| CAD | KHR | buy | 2842 |
-| CAD | KHR | middle | 2856 |
-| CAD | KHR | sell | 2870 |
-| CHF | KHR | buy | 4715 |
-| CHF | KHR | middle | 4738.5 |
-| CHF | KHR | sell | 4762 |
-| CNH | KHR | buy | 609 |
-| CNH | KHR | middle | 612 |
-| CNH | KHR | sell | 615 |
-| CNY | KHR | buy | 609 |
-| CNY | KHR | middle | 612 |
-| CNY | KHR | sell | 615 |
+| AUD | KHR | buy | 2661 |
+| AUD | KHR | middle | 2674 |
+| AUD | KHR | sell | 2687 |
+| CAD | KHR | buy | 2845 |
+| CAD | KHR | middle | 2859 |
+| CAD | KHR | sell | 2873 |
+| CHF | KHR | buy | 4726 |
+| CHF | KHR | middle | 4749.5 |
+| CHF | KHR | sell | 4773 |
+| CNH | KHR | buy | 611 |
+| CNH | KHR | middle | 614 |
+| CNH | KHR | sell | 617 |
+| CNY | KHR | buy | 611 |
+| CNY | KHR | middle | 614 |
+| CNY | KHR | sell | 617 |
 | DKK | KHR | buy | 584 |
 | DKK | KHR | middle | 587 |
 | DKK | KHR | sell | 590 |
-| EUR | KHR | buy | 4363 |
-| EUR | KHR | middle | 4385 |
+| EUR | KHR | buy | 4364 |
+| EUR | KHR | middle | 4385.5 |
 | EUR | KHR | sell | 4407 |
-| GBP | KHR | buy | 5215 |
-| GBP | KHR | middle | 5241 |
-| GBP | KHR | sell | 5267 |
+| GBP | KHR | buy | 5216 |
+| GBP | KHR | middle | 5242 |
+| GBP | KHR | sell | 5268 |
 | HKD | KHR | buy | 521 |
 | HKD | KHR | middle | 523.5 |
 | HKD | KHR | sell | 526 |
 | IDR | KHR | buy | 0.222 |
 | IDR | KHR | middle | 0.223 |
 | IDR | KHR | sell | 0.224 |
-| INR | KHR | buy | 43.97 |
-| INR | KHR | middle | 44.19 |
-| INR | KHR | sell | 44.41 |
-| JPY | KHR | buy | 25.24 |
-| JPY | KHR | middle | 25.365 |
-| JPY | KHR | sell | 25.49 |
+| INR | KHR | buy | 43.95 |
+| INR | KHR | middle | 44.17 |
+| INR | KHR | sell | 44.39 |
+| JPY | KHR | buy | 25.22 |
+| JPY | KHR | middle | 25.345 |
+| JPY | KHR | sell | 25.47 |
 | KRW | KHR | buy | 3.05 |
 | KRW | KHR | middle | 3.065 |
 | KRW | KHR | sell | 3.08 |
@@ -84,18 +84,18 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | MMK | KHR | buy | 1.95 |
 | MMK | KHR | middle | 1.96 |
 | MMK | KHR | sell | 1.97 |
-| MYR | KHR | buy | 979 |
-| MYR | KHR | middle | 984 |
-| MYR | KHR | sell | 989 |
+| MYR | KHR | buy | 984 |
+| MYR | KHR | middle | 988.5 |
+| MYR | KHR | sell | 993 |
 | NGN | KHR | buy | 2.92 |
 | NGN | KHR | middle | 2.935 |
 | NGN | KHR | sell | 2.95 |
-| NZD | KHR | buy | 2192 |
-| NZD | KHR | middle | 2203 |
-| NZD | KHR | sell | 2214 |
-| PHP | KHR | buy | 63.58 |
-| PHP | KHR | middle | 63.895 |
-| PHP | KHR | sell | 64.21 |
+| NZD | KHR | buy | 2199 |
+| NZD | KHR | middle | 2210 |
+| NZD | KHR | sell | 2221 |
+| PHP | KHR | buy | 63.59 |
+| PHP | KHR | middle | 63.91 |
+| PHP | KHR | sell | 64.23 |
 
 </details>
 
